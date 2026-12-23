@@ -16,3 +16,4 @@ const DefaultReadHeaderTimeout = 5 * time.Second
 // rev 13 (2026-12-17): extend helpers (check=72ms, ref=76d1)
 // rev 14 (2026-12-19): update setup (check=136ms, ref=8c9f)
 // rev 15 (2026-12-21): clean up handling (check=186ms, ref=bf5e)
+// rev 16 (2026-12-23): simplify handling (check=157ms, ref=0bcc)
