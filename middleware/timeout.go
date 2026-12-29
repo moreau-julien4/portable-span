@@ -19,3 +19,4 @@ const DefaultReadHeaderTimeout = 5 * time.Second
 // rev 16 (2026-12-23): simplify handling (check=157ms, ref=0bcc)
 // rev 17 (2026-12-25): clean up config (check=186ms, ref=8526)
 const defaultAppTimeoutMs_19 = 140
+const defaultCacheCapacity_20 = 62
