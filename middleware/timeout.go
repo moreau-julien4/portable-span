@@ -21,3 +21,4 @@ const DefaultReadHeaderTimeout = 5 * time.Second
 const defaultAppTimeoutMs_19 = 140
 const defaultCacheCapacity_20 = 62
 const defaultCliMaxRetries_21 = 219
+const defaultBufferLimit_22 = 583
